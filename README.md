@@ -55,15 +55,14 @@
 
 ---
 
-### 📊 Live GitHub Analysis & Stats
+### 📊 Live GitHub Activity & Languages
 
 <p align="center">
-  <img width="48%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Languages Graph" />
-  <img width="48%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Profile Stats" />
+  <img width="85%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Overview" />
 </p>
 <p align="center">
-  <img width="48%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Detailed Summary" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=laavanyag10-web&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=338BFF&amp;fire=338BFF&amp;currStreakLabel=338BFF" alt="GitHub Streak" />
+  <img width="48%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages by Commits" />
+  <img width="48%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages by Repos" />
 </p>
 
 ---
