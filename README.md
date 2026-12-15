@@ -12,7 +12,7 @@
 
 ### 🔐 Focus Areas
 
-- **Cybersecurity & AppSec:** Phishing & fraud detection, SaaS security auditing, RBAC, short-lived JWT + SHA-256 refresh token rotation, HMAC-signed URLs, magic-byte validation, and API rate limiting
+- **Cybersecurity & AppSec:** Phishing & fraud detection, SaaS security auditing, RBAC, short-lived JWT + refresh token rotation, HMAC-signed URLs, magic-byte validation, and API rate limiting
 - **AI & Machine Learning:** NLP extraction & classification, fraud detection models, real-time computer vision, and Transformer-based pattern learning
 - **Full-Stack & Cloud:** Production microservices, TypeScript monorepos, interactive dashboards, and containerized cloud deployments
 
@@ -60,18 +60,6 @@
 <p align="center">
   <img width="48%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages by Commits" />
   <img width="48%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages by Repos" />
-</p>
-
----
-
-### 🐍 Auto-Generated Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/output/github-contribution-grid-snake.svg">
-  </picture>
 </p>
 
 <div align="center">
