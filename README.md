@@ -4,7 +4,7 @@
 
 <h3 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=338BFF&center=true&vCenter=true&width=700&lines=Cybersecurity+%26+AI%2FML+Engineer;Full-Stack+Developer+%7C+AppSec+%26+Threat+Detection;Building+Secure%2C+Intelligent+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=338BFF&center=true&vCenter=true&width=700&lines=Cybersecurity+%26+AI%2FML+Engineer;Open+Source+Enthusiast+%7C+Full-Stack+Developer;Building+Secure%2C+Intelligent+Systems" alt="Typing SVG" />
   </a>
 </h3>
 
