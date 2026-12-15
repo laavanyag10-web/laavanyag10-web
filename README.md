@@ -4,9 +4,17 @@
 
 <h3 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=338BFF&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+%7C+Full-Stack+Developer;Building+Intelligent+Systems+%26+Developer+Tools;Always+Learning+%26+Shipping" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=338BFF&center=true&vCenter=true&width=700&lines=Cybersecurity+%26+AI%2FML+Engineer;Full-Stack+Developer+%7C+AppSec+%26+Threat+Detection;Building+Secure%2C+Intelligent+Systems" alt="Typing SVG" />
   </a>
 </h3>
+
+---
+
+### 🔐 Focus Areas
+
+- **Cybersecurity & AppSec:** Threat & phishing link detection, SaaS security auditing, RBAC, short-lived JWT + refresh token rotation, HMAC-signed URLs, and API rate limiting
+- **AI & Machine Learning:** NLP extraction & classification, fraud detection models, computer vision, and Transformer-based pattern learning
+- **Full-Stack & Cloud:** Production microservices, REST APIs, real-time dashboards, and containerized deployments
 
 ---
 
@@ -14,10 +22,10 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**ScamShield India**](https://github.com/laavanyag10-web/scamshield-india) | Explainable, privacy-first phishing link & scam message detector tuned for Indian fraud patterns (KYC, UPI, digital arrest) | `Python` `FastAPI` `React` `scikit-learn` |
+| [**SaaS Sprawl Auditor**](https://github.com/laavanyag10-web/saas-sprawl-auditor) | OpenEnv security auditing environment for detecting SaaS sprawl, risky access, and policy violations | `Python` `Security Auditing` |
+| [**Document Intelligence**](https://github.com/laavanyag10-web/document-intelligence) | Secure microservices OCR & NLP platform with RBAC, JWT rotation, HMAC-signed URLs, and magic-byte validation ([Live Demo](https://client-production-cfbc1213.up.railway.app)) | `TypeScript` `React` `FastAPI` `spaCy` `OpenCV` |
 | [**DevForge**](https://github.com/laavanyag10-web/DevForge) | Monorepo featuring a control plane, dashboard, web IDE, VS Code extension, and KubePilot CLI | `TypeScript` `Node.js` `Docker` |
-| [**Document Intelligence**](https://github.com/laavanyag10-web/document-intelligence) | Microservices OCR & NLP platform for invoice/contract extraction with RBAC and live analytics ([Live Demo](https://client-production-cfbc1213.up.railway.app)) | `TypeScript` `React` `FastAPI` `spaCy` `OpenCV` |
-| [**ScamShield India**](https://github.com/laavanyag10-web/scamshield-india) | Explainable, privacy-first scam message & link checker tuned for Indian fraud patterns | `Python` `FastAPI` `React` `scikit-learn` |
-| [**SaaS Sprawl Auditor**](https://github.com/laavanyag10-web/saas-sprawl-auditor) | OpenEnv environment for automated SaaS security auditing and policy evaluation | `Python` |
 | [**PatternBoost Math Experiments**](https://github.com/laavanyag10-web/transformers_math_experiments) | Alternating local search and Transformer pattern learning for extremal combinatorics | `Python` `PyTorch` `Julia` |
 | [**Neural Interface 2.0**](https://github.com/laavanyag10-web/Neural_Interface2.0) | Multimodal AI interface tracking hand & face biometrics in real time | `JavaScript` `MediaPipe` `p5.js` |
 
@@ -37,11 +45,12 @@
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" />
   <br/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT%20%2F%20RBAC-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 </p>
 
 ---
