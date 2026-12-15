@@ -55,11 +55,8 @@
 
 ---
 
-### 📊 Live GitHub Activity & Languages
+### 📊 Top Languages
 
-<p align="center">
-  <img width="85%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Overview" />
-</p>
 <p align="center">
   <img width="48%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages by Commits" />
   <img width="48%" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages by Repos" />
@@ -75,14 +72,6 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/output/github-contribution-grid-snake.svg">
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/output/github-contribution-grid-snake.svg">
   </picture>
-</p>
-
----
-
-### 🌟 3D Contribution Analysis
-
-<p align="center">
-  <img width="600" src="https://raw.githubusercontent.com/laavanyag10-web/laavanyag10-web/main/profile-3d-contrib/profile-night-view.svg" alt="3D Profile Stats" />
 </p>
 
 <div align="center">
