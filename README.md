@@ -12,7 +12,7 @@
 
 ### 🔐 Focus Areas
 
-- **Cybersecurity & AppSec:** Phishing & fraud detection, SaaS security auditing, RBAC, short-lived JWT + refresh token rotation, HMAC-signed URLs, magic-byte validation, and API rate limiting
+- **Cybersecurity & AppSec:** Phishing & fraud detection, SaaS security auditing, RBAC, short-lived JWT + SHA-256 refresh token rotation, HMAC-signed URLs, magic-byte validation, and API rate limiting
 - **AI & Machine Learning:** NLP extraction & classification, fraud detection models, real-time computer vision, and Transformer-based pattern learning
 - **Full-Stack & Cloud:** Production microservices, TypeScript monorepos, interactive dashboards, and containerized cloud deployments
 
@@ -22,12 +22,13 @@
 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **ScamShield India** | Explainable, privacy-first phishing link & scam message detector tuned for Indian fraud patterns (KYC, UPI, digital arrest) | `Python` `FastAPI` `React` `scikit-learn` | [Repo](https://github.com/laavanyag10-web/scamshield-india) · [Live Demo](https://scamshield-india-81cg.onrender.com) |
-| **SaaS Sprawl Auditor** | OpenEnv security auditing environment for detecting SaaS sprawl, risky permissions, and policy violations | `Python` `AppSec` | [Repo](https://github.com/laavanyag10-web/saas-sprawl-auditor) · [Live Demo](https://saas-sprawl-auditor.vercel.app) |
-| **Document Intelligence** | Secure microservices OCR & NLP platform with RBAC, JWT rotation, HMAC-signed preview URLs, and analytics | `TypeScript` `React` `FastAPI` `spaCy` `OpenCV` | [Repo](https://github.com/laavanyag10-web/document-intelligence) · [Live Demo](https://client-production-cfbc1213.up.railway.app) |
 | **DevForge** | Developer platform monorepo featuring a control plane, dashboard, web IDE, VS Code extension, and KubePilot CLI | `TypeScript` `Node.js` `Docker` | [Repo](https://github.com/laavanyag10-web/DevForge) · [Live Demo](https://dev-forge-theta.vercel.app) |
+| **Document Intelligence** | Secure microservices OCR & NLP platform with RBAC, JWT rotation, HMAC-signed preview URLs, and analytics | `TypeScript` `React` `FastAPI` `spaCy` `OpenCV` | [Repo](https://github.com/laavanyag10-web/document-intelligence) · [Live Demo](https://client-production-cfbc1213.up.railway.app) |
+| **SaaS Sprawl Auditor** | OpenEnv security auditing environment for detecting SaaS sprawl, risky permissions, and policy violations | `Python` `AppSec` | [Repo](https://github.com/laavanyag10-web/saas-sprawl-auditor) · [Live Demo](https://saas-sprawl-auditor.vercel.app) |
 | **PatternBoost Math Experiments** | Alternating local search and PyTorch Transformer pattern learning for extremal combinatorics | `Python` `PyTorch` `Julia` | [Repo](https://github.com/laavanyag10-web/transformers_math_experiments) |
+| **ScamShield India** | Explainable, privacy-first phishing link & scam message detector tuned for Indian fraud patterns (KYC, UPI, digital arrest) | `Python` `FastAPI` `React` `scikit-learn` | [Repo](https://github.com/laavanyag10-web/scamshield-india) · [Live Demo](https://scamshield-india-81cg.onrender.com) |
 | **Neural Interface 2.0** | Multimodal AI interface tracking hand & face biometrics in real time | `JavaScript` `MediaPipe` `p5.js` | [Repo](https://github.com/laavanyag10-web/Neural_Interface2.0) |
+| **Flower AI Identifier** | Image classification web app built with Transfer Learning in TensorFlow/Keras and Gradio | `Python` `TensorFlow` `Keras` `Gradio` | [Repo](https://github.com/laavanyag10-web/Flower-Classification-Transfer-Learning) |
 
 ---
 
