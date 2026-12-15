@@ -22,7 +22,7 @@
 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **ScamShield India** | Explainable, privacy-first phishing link & scam message detector tuned for Indian fraud patterns (KYC, UPI, digital arrest) | `Python` `FastAPI` `React` `scikit-learn` | [Repo](https://github.com/laavanyag10-web/scamshield-india) |
+| **ScamShield India** | Explainable, privacy-first phishing link & scam message detector tuned for Indian fraud patterns (KYC, UPI, digital arrest) | `Python` `FastAPI` `React` `scikit-learn` | [Repo](https://github.com/laavanyag10-web/scamshield-india) · [Live Demo](https://scamshield-india-81cg.onrender.com) |
 | **SaaS Sprawl Auditor** | OpenEnv security auditing environment for detecting SaaS sprawl, risky permissions, and policy violations | `Python` `AppSec` | [Repo](https://github.com/laavanyag10-web/saas-sprawl-auditor) · [Live Demo](https://saas-sprawl-auditor.vercel.app) |
 | **Document Intelligence** | Secure microservices OCR & NLP platform with RBAC, JWT rotation, HMAC-signed preview URLs, and analytics | `TypeScript` `React` `FastAPI` `spaCy` `OpenCV` | [Repo](https://github.com/laavanyag10-web/document-intelligence) · [Live Demo](https://client-production-cfbc1213.up.railway.app) |
 | **DevForge** | Developer platform monorepo featuring a control plane, dashboard, web IDE, VS Code extension, and KubePilot CLI | `TypeScript` `Node.js` `Docker` | [Repo](https://github.com/laavanyag10-web/DevForge) · [Live Demo](https://dev-forge-theta.vercel.app) |
