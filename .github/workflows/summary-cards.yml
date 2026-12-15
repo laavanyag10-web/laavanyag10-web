@@ -2,11 +2,18 @@ name: GitHub-Profile-Summary-Cards
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "15 0 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
+    paths:
+      - ".github/workflows/summary-cards.yml"
+      - "README.md"
+
+concurrency:
+  group: main-branch-writer
+  cancel-in-progress: false
 
 jobs:
   build:
